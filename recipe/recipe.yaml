@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: realtime
-  version: "2.34.2"
+  version: "2.34.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: b409f14b1bbcf52e4d6096cc432ead861d90d5ef53155ac9da67875ef1f35281
+  sha256: c9f4d4c5f89eb68d069312d9832cd82facc40773ce84e2e6550196166846b138
 
 build:
   number: 0
